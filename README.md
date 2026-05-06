@@ -139,7 +139,7 @@ mood-journal/
 
 ## 1. Clone Repository
 
-git clone YOUR_REPO_LINK
+git clone https://github.com/mithranlabs/mood-journal.git
 
 ---
 
